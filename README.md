@@ -62,12 +62,15 @@ Aplicación disponible en: http://localhost:5173
 
 Estructura modular:
 
+```bash
 src/
  ├── auth/        → Registro, Login, JWT
  ├── pokemon/     → Integración con PokeAPI
  ├── cart/        → Carrito por usuario
  └── main.ts
  
+ ```
+
 Principios aplicados:
 
 -   Arquitectura modular
@@ -84,6 +87,8 @@ El backend actúa como capa intermedia entre el frontend y PokeAPI.
 
 Estructura:
 
+```bash
+
 src/
  ├── api/           → Comunicación con backend (Axios)
  ├── components/    → Componentes reutilizables
@@ -92,6 +97,8 @@ src/
  ├── routes/        → Protección de rutas
  └── styles/
 
+ ```
+ 
 Características principales:
 
 -   Slider horizontal arrastrable
