@@ -31,7 +31,7 @@ export function StorePage() {
   const [listError, setListError] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const LIMIT = 150;
-  const [offset, setOffset] = useState(0);
+  const [offset] = useState(0);
   const sliderRef = useRef<HTMLDivElement | null>(null);
   const [detailAnimKey, setDetailAnimKey] = useState(0);
   const [category, setCategory] = useState("all");
@@ -145,7 +145,7 @@ export function StorePage() {
       if (!isDown) return;
       e.preventDefault();
       const x = e.pageX - el.offsetLeft;
-      const walk = (x - startX) * 1.2;
+      const walk = (x - startX) * 1.5;
       el.scrollLeft = scrollLeft - walk;
     };
 
@@ -323,7 +323,6 @@ export function StorePage() {
           )}
         </div>
 
-        {/* Barra superior: Search + botón Filtrar */}
         <div className="d-flex gap-2 align-items-center px-3 mb-3">
           <input
             className="form-control"
@@ -355,7 +354,6 @@ export function StorePage() {
           </button>
         </div>
 
-        {/* Offcanvas filtros */}
         <div
           className="offcanvas offcanvas-end"
           tabIndex={-1}
@@ -431,15 +429,12 @@ export function StorePage() {
           </div>
         </div>
 
-        {/* Listado abajo */}
-
-        {/* Slider horizontal */}
         <div ref={sliderRef} className="poke-slider">
           {filtered.map((p) => {
             const active = p.id === selectedId;
 
             return (
-              <div className="poke-slide" key={p.id}>
+              <div className="poke-slide slider" key={p.id}>
                 <div
                   className={`card h-100 shadow-sm ${active ? "border-primary" : ""}`}
                   role="button"
@@ -452,6 +447,7 @@ export function StorePage() {
                       src={p.image}
                       className="card-img-top p-1"
                       alt={p.name}
+                      draggable={false}
                       style={{
                         height: 155,
                         objectFit: "contain",

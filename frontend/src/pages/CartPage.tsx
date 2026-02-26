@@ -80,7 +80,6 @@ export function CartPage() {
 
   useEffect(() => {
     loadCart();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const total = rows.reduce((acc, r) => acc + r.price * r.qty, 0);

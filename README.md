@@ -1,6 +1,4 @@
-# 🛒 Lgsus PokéStore --- Prueba Técnica
-
-Aplicación Fullstack desarrollada como prueba técnica.
+# Lgsus PokéStore
 
 ## Stack Tecnológico
 
@@ -13,7 +11,7 @@ Aplicación Fullstack desarrollada como prueba técnica.
 
 ------------------------------------------------------------------------
 
-# 🚀 Instalación
+# Instalación
 
 ## Requisitos
 
@@ -36,7 +34,7 @@ npm install
 
 ------------------------------------------------------------------------
 
-# ▶️ Ejecución
+# Ejecución
 
 ## Backend
 
@@ -58,7 +56,7 @@ Aplicación disponible en: http://localhost:5173
 
 ------------------------------------------------------------------------
 
-# 🏗 Arquitectura
+# Arquitectura
 
 ## Backend (NestJS)
 
@@ -107,7 +105,7 @@ Características principales:
 
 ------------------------------------------------------------------------
 
-# 🌐 Integración con PokeAPI
+# Integración con PokeAPI
 
 Fuente oficial: https://pokeapi.co/api/v2/pokemon
 
@@ -125,7 +123,7 @@ Flujo:
 
 ------------------------------------------------------------------------
 
-# 🧪 Testing
+# Testing
 
 ## Backend --- Unit Tests
 

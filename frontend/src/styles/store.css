@@ -16,6 +16,12 @@
   fill: #fff;
 }
 
+.slider {
+  user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}
+
 .poke-slide {
   flex: 0 0 auto;
   width: 180px;

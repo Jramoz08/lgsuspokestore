@@ -34,12 +34,12 @@ export function LoginPage() {
         <div className="text-center">
           <Link to="#" className="text-center">
             <img
-              className="img-fluid w-50 d-block d-sm-none mx-auto"
+              className="img-fluid w-50 d-block d-sm-none mx-auto logo"
               src="https://ftp.mathilde-ads.com/343-582e2218dff2ab22d5f68b6ade134537.webp"
               alt="pokestorelgsus"
             />
             <img
-              className="img-fluid w-25 d-none d-sm-block mx-auto"
+              className="img-fluid w-25 d-none d-sm-block mx-auto logo"
               src="https://ftp.mathilde-ads.com/343-582e2218dff2ab22d5f68b6ade134537.webp"
               alt="pokestorelgsus"
             />

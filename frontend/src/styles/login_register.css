@@ -8,6 +8,13 @@
   image-rendering: pixelated;
 }
 
+.logo {
+  user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  pointer-events: none;
+}
+
 .bg_opacity {
   background-color: rgba(0, 0, 0, 0.5);
   width: 100%;
