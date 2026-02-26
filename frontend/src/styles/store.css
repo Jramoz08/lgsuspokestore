@@ -1,0 +1,273 @@
+.poke-slider {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 8px 8px 15px;
+  scroll-behavior: smooth;
+  min-height: 345px;
+}
+
+.poke-slider::-webkit-scrollbar {
+  height: 10px;
+}
+
+.btn:hover {
+  cursor: pointer;
+  fill: #fff;
+}
+
+.poke-slide {
+  flex: 0 0 auto;
+  width: 180px;
+  transition: all 0.5s ease-in-out;
+}
+
+.text-1 {
+  width: 25%;
+}
+
+.store_bg {
+  background-color: #000;
+  background-image: url("https://project-paemon-31jm.vercel.app/mnslf2y8hxab1%20(1).gif");
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.poke-slide .Nature {
+  color: #fff;
+  background: #78cd54;
+  width: 60%;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.min-vh-80 {
+  min-height: 20rem;
+}
+
+.types_pokemon > .grass {
+  color: #fff;
+  background: #96da83;
+  border-radius: 10px;
+}
+
+.types_pokemon > .fire {
+  color: #fff;
+  background: #ff421c;
+  border-radius: 10px;
+}
+
+.types_pokemon > .electric {
+  color: #000000;
+  background: #ffff1c;
+  border-radius: 10px;
+}
+
+.types_pokemon > .steel {
+  color: #000000;
+  background: #1c99ff;
+  border-radius: 10px;
+}
+
+.types_pokemon > .ice {
+  color: #ffffff;
+  background: #a0b5c6;
+  border-radius: 10px;
+}
+
+.card-body > .Electric {
+  color: #000000;
+  background: #ffff1c;
+  width: 60%;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.types_pokemon > .flying {
+  color: #fff;
+  background: #1cb3ff;
+  border-radius: 10px;
+}
+
+.types_pokemon > .poison {
+  color: #fff;
+  background: #ab549a;
+  border-radius: 10px;
+}
+
+.types_pokemon > .bug {
+  color: #fff;
+  background: #ab9f54;
+  border-radius: 10px;
+}
+
+.types_pokemon > .dragon {
+  color: #fff;
+  background: #1a5127;
+  border-radius: 10px;
+}
+.types_pokemon > .rock {
+  color: #fff;
+  background: #4b5458;
+  border-radius: 10px;
+}
+.types_pokemon > .ground {
+  color: #fff;
+  background: #585245;
+  border-radius: 10px;
+}
+.types_pokemon > .fighting {
+  color: #fff;
+  background: #ca6957;
+  border-radius: 10px;
+}
+
+.types_pokemon > .fairy {
+  color: #fff;
+  background: #549eab;
+  border-radius: 10px;
+}
+
+.types_pokemon > .ghost {
+  color: #000000;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.types_pokemon > .dark {
+  color: #fff;
+  background: #000000;
+  border-radius: 10px;
+  border: 1.5px solid #fff
+}
+
+.types_pokemon > .psychic {
+  color: #fff;
+  background: #8254ab;
+  border-radius: 10px;
+}
+
+.types_pokemon > .normal {
+  color: #fff;
+  background: #aba254;
+  border-radius: 10px;
+}
+
+.types_pokemon > .water {
+  color: #fff;
+  background: #3295f6;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.types_pokemon > .classic {
+  color: #fff;
+  background: #78cd54;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.poke-slide:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+  border-radius: 8px;
+  border: 2px solid #5f9ea0;
+  background: cadetblue;
+}
+
+.poke-slide .card-body {
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(95, 158, 160, 1) 10%
+  );
+  transition: all 0.3s ease-in-out;
+  border-radius: 6px;
+}
+
+.poke-slide .card-body:hover {
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 1) -1%,
+    rgba(95, 158, 160, 1) 90%
+  );
+  transition: all 0.3s ease-in-out;
+  border-radius: 6px;
+}
+
+.poke-slide .Fire {
+  color: #fff;
+  background: #ff421c;
+  width: 50%;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.poke-slide .Water {
+  color: #fff;
+  background: #3295f6;
+  width: 50%;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.poke-slide .Classic {
+  color: #fff;
+  background: #78cd54;
+  width: 50%;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.poke-slide .Mystic {
+  color: #fff;
+  background: #cdc754;
+  width: 50%;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.detail-animate {
+  animation: detailSlideDown 1000ms ease-out;
+}
+
+@keyframes detailSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .text-1 {
+    width: 100%;
+  }
+
+  .store_bg {
+    min-height: 100%;
+  }
+
+  .content_detail {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .detail-animate {
+    animation: detailSlideDown 1000ms ease-out;
+  }
+
+  .content_detail.mt-4.mx-5 > div.d-flex.gap-2.align-items-center.px-3.mb-3{
+    button {
+      width: 100%;
+    };
+    flex-direction: column-reverse;
+  }
+}

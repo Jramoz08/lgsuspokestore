@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ae1086fe-6d31-47d6-a01b-06d069194022",
+    "email": "test@mail.com",
+    "passwordHash": "$2b$10$HP.Uk9P5IHIGzbAJh.szjuzrC1MARtrgW861lcAR0rccilzAcDMyO",
+    "createdAt": "2026-02-21T12:13:20.448Z"
+  },
+  {
+    "id": "f4db6ccd-a3b4-4855-8a64-107ebdeb114a",
+    "email": "jramoz083957@gmail.com",
+    "passwordHash": "$2b$10$pkClbKCuz9gH0guBiTLQJ.AQwRf2PF.WY4rh9qo5LNBXoGHWWxRra",
+    "createdAt": "2026-02-21T13:40:41.716Z"
+  },
+  {
+    "id": "814ffa52-e94c-4103-bc49-0ed58026e5ed",
+    "email": "jramoz@gmail.com",
+    "passwordHash": "$2b$10$2O/szzVRla.HYGmTcxcdue/qvgEiwfk0WQAzMd4dw0/3iG.0qvsGu",
+    "createdAt": "2026-02-21T16:37:48.633Z"
+  }
+]
